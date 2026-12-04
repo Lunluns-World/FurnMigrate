@@ -21,3 +21,6 @@ dist/
 # project instructions for the local assistant (server environment details)
 CLAUDE.md
 custom-textures/
+
+# make-furniture skill: its own repo (Lunluns-World/FurnitureSkill), cloned here
+.claude/skills/make-furniture/

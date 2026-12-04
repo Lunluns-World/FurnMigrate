@@ -13,6 +13,8 @@
 
 另一個 repo **[FurnGuard](https://github.com/Lunluns-World/FurnGuard)** 會一直留在伺服器上：它阻止舊的 DiceFurniture 物品（其實是原版生怪蛋）被當成生怪蛋使用，並把它們換成新傢俱。
 
+製作和修改傢俱的 Claude Code Skill 放在 **[FurnitureSkill](https://github.com/Lunluns-World/FurnitureSkill)**，用 `git clone https://github.com/Lunluns-World/FurnitureSkill.git .claude/skills/make-furniture` 裝進這個 repo。
+
 文件：
 
 - [docs/findings.md](docs/findings.md)：研究筆記。所有 FurnitureLib、Oraxen 行為的出處，以及測試發現的問題。
